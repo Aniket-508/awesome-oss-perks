@@ -1,0 +1,25 @@
+{
+  "slug": "seqora",
+  "name": "Seqora Pro for open-source maintainers",
+  "provider": "Seqora",
+  "url": "https://seqora.dev/education/",
+  "category": "devtools",
+  "description": "Seqora gives maintainers of active open-source projects a free one-year Pro licence for its desktop database client.",
+  "perks": [
+    {
+      "title": "Free Pro licence",
+      "description": "A one-year Seqora Pro licence at no cost (normally $99 a year)."
+    }
+  ],
+  "eligibility": [
+    "You own or regularly commit to a public repository with real commits in the last three months.",
+    "One grant per person.",
+    "Not for companies or commercial teams."
+  ],
+  "applicationProcess": [
+    "Email Seqora with your profile and repository; details are at https://seqora.dev/education/.",
+    "Applications are approved by hand within a few days."
+  ],
+  "duration": "1 year, renewable by asking again after a year",
+  "tags": ["database", "sql", "developer-tools"]
+}
