@@ -75,6 +75,7 @@ Free tools, services, and credits offered to open-source projects and their main
 
 ## Hosting & Deployment
 
+- [Fondation Simafri](https://www.simafri.com/en/free-vps-for-open-source-projects/) - Fondation Simafri offers open source projects a free managed VPS (2 vCPU, 4 GB of memory, 50 GB of storage) for their demo, documentation or forum, for as long as the project stays active. The Foundation supports a limited number of projects, subject to available stock.
 - [Netlify](https://www.netlify.com/open-source/) - Netlify offers a dedicated Open Source plan with generous credits, unlimited team members, and free production deploys for qualifying projects.
 - [Vercel](https://vercel.com/open-source-program) - Vercel provides platform credits, community support, and an OSS Starter Pack with third-party credits to power open-source projects.
 
