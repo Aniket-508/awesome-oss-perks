@@ -1,0 +1,35 @@
+{
+  "slug": "simafri-vps-for-open-source",
+  "name": "Simafri VPS for Open Source",
+  "provider": "Fondation Simafri",
+  "url": "https://www.simafri.com/en/free-vps-for-open-source-projects/",
+  "category": "hosting",
+  "description": "Fondation Simafri offers open source projects a free managed VPS (2 vCPU, 4 GB of memory, 50 GB of storage) for their demo, documentation or forum, for as long as the project stays active. The Foundation supports a limited number of projects, subject to available stock.",
+  "perks": [
+    {
+      "title": "Free Managed VPS",
+      "description": "2 vCPU, 4 GB of memory and 50 GB of storage, with server monitoring, system updates and nightly backups."
+    },
+    {
+      "title": "For As Long As the Project Lives",
+      "description": "The VPS stays offered while the project stays active. After twelve months without a commit, three months' notice before the server stops; data can be extracted at any time."
+    },
+    {
+      "title": "Encrypted Backups",
+      "description": "Seven nights of encrypted copies kept outside the server, restored on request."
+    }
+  ],
+  "eligibility": [
+    "Project published under a recognized open source license.",
+    "Active project that keeps receiving commits.",
+    "A real need for a server: a demo, documentation or a forum to run.",
+    "A named maintainer who leads the project and stays the point of contact.",
+    "No commercial offer on the server: the VPS serves the project itself.",
+    "One line in the project's README and on its site: \"Hosting sponsored by Simafri (managed VPS)\"."
+  ],
+  "applicationProcess": [
+    "Fill in the form on the program page with the project name, the repository link, its license, the maintainer's name and what the server will run, or write to fondation@simafri.com.",
+    "Fondation Simafri checks the program conditions and replies in writing."
+  ],
+  "tags": ["hosting", "vps", "managed", "open-source"]
+}
