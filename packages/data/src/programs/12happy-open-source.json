@@ -1,0 +1,39 @@
+{
+  "slug": "12happy-open-source",
+  "name": "12happy for Open Source",
+  "provider": "12happy",
+  "url": "https://www.12hpy.com/open-source",
+  "category": "monitoring",
+  "description": "The 12happy Pro plan at no cost for open-source maintainers: uptime monitoring and status pages for the project's own site, docs, package registry, demo or API.",
+  "perks": [
+    {
+      "title": "12 months of the Pro plan",
+      "description": "Renewed each year while the project is active."
+    },
+    {
+      "title": "20 monitors",
+      "description": "Checked as often as every 60 seconds."
+    },
+    {
+      "title": "Up to 3 status pages",
+      "description": "Each on the project's own domain, such as status.yourproject.org."
+    },
+    {
+      "title": "Alert channels",
+      "description": "Every alert channel except SMS."
+    }
+  ],
+  "eligibility": [
+    "Maintain a public repository under an OSI-approved or FSF-free license.",
+    "The repository has a commit in the last 90 days.",
+    "Monitors watch the project's own services (site, docs, package registry, demo or API).",
+    "Projects that sell their own paid or hosted plan don't qualify.",
+    "Up to 3 projects per person."
+  ],
+  "applicationProcess": [
+    "Email support@12hpy.com with the repository link, the email of your 12happy account, what you want to watch and one line on the project.",
+    "12happy replies within 2 working days."
+  ],
+  "duration": "12 months, renewed each year while the project is active",
+  "tags": ["uptime-monitoring", "status-page", "monitoring", "open-source"]
+}
