@@ -5,6 +5,11 @@
   "url": "https://uiverify.ai/docs/free-for-open-source",
   "applicationUrl": "https://uiverify.ai/pricing",
   "category": "testing",
+  "contact": {
+    "name": "Igor Luchenkov",
+    "role": "Founder",
+    "url": "https://www.linkedin.com/in/igor-luchenkov/"
+  },
   "description": "Free visual regression testing for open source projects, built for coding agents. Includes 50,000 snapshots per month, self-serve at sign-up with no approval and no credit card.",
   "perks": [
     {
