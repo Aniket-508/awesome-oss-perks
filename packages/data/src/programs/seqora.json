@@ -4,6 +4,12 @@
   "provider": "Seqora",
   "url": "https://seqora.dev/education/",
   "category": "devtools",
+  "contact": {
+    "name": "Ayushman Gupta",
+    "role": "Founder",
+    "url": "https://ayushman.dev",
+    "linkedin": "https://www.linkedin.com/in/ayushman-git"
+  },
   "description": "Seqora gives maintainers of active open-source projects a free one-year Pro licence for its desktop database client.",
   "perks": [
     {
