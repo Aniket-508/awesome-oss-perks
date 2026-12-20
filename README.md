@@ -61,11 +61,13 @@ Free tools, services, and credits offered to open-source projects and their main
 - [Cal.com](https://cal.com/help/event-types/sponsor) - Cal.com sponsors open source projects with free access to their scheduling platform. Projects must display a 'Book us with Cal.com' banner in their README and website footer.
 - [Crowdin](https://crowdin.com/page/open-source-project-setup-request) - Free localization platform for open source projects with an OSI-approved license, including translation memory, glossaries, 700+ integrations, and GitHub/GitLab/Bitbucket sync.
 - [cubic](https://cubic.dev) - The leading AI code review platform – used by teams like Resend, n8n, Better Auth, and thousands of other open source teams.
+- [Featureflip](https://featureflip.io/open-source/) - Featureflip gives open-source projects its Pro feature flag plan free, with no end date, for flags in the project itself.
 - [GitBook](https://docs.gitbook.com/account-management/plans/apply-for-the-non-profit-open-source-plan) - Free Community plan for open source projects with access to all Ultimate features (except SAML SSO), GitHub/GitLab sync, unlimited contributors, and no hosting fees.
 - [GitLab](https://about.gitlab.com/solutions/open-source/) - GitLab provides free Ultimate-tier features and 50,000 compute minutes for qualifying open-source projects through the GitLab for Open Source Program.
 - [JetBrains](https://www.jetbrains.com/community/opensource/) - JetBrains offers free All Products Pack subscriptions for open-source project core teams, covering all JetBrains IDEs for development.
 - [Mintlify](https://www.mintlify.com/oss-program) - Non-commercial open source projects get Mintlify's Pro plan for free (normally $300/month), including custom domains, advanced analytics, API playground, AI chat, and version control.
 - [Sanity](https://www.sanity.io/docs/open-source-plan) - Sanity offers its Growth plan for free to non-monetized open source projects, including 3 datasets, 25 users, SAML SSO, and no credit card required as long as you stay within quotas.
+- [Seqora](https://seqora.dev/education/) - Seqora gives maintainers of active open-source projects a free one-year Pro licence for its desktop database client.
 - [Stainless](https://stainless.com/pricing) - Free Starter plan (normally $79/mo per generator) for qualifying non-commercial open-source projects, including SDK, documentation site, and MCP server generation from OpenAPI specs.
 - [Webclaw](https://webclaw.io/oss) - webclaw for OSS gives open-source builders 100,000 free web-scraping credits a month, a feature on webclaw.io, and a direct line to the team. You ship the tool. Your users find webclaw.
 
@@ -90,9 +92,11 @@ Free tools, services, and credits offered to open-source projects and their main
 
 ## Monitoring & Observability
 
+- [12happy](https://www.12hpy.com/open-source) - The 12happy Pro plan at no cost for open-source maintainers: uptime monitoring and status pages for the project's own site, docs, package registry, demo or API.
 - [Datadog](https://www.datadoghq.com/partner/open-source/) - Free Datadog accounts for open source projects providing cloud observability and security monitoring. Used by the Apache Software Foundation, Python Software Foundation, ElectronJS, Ruby, and Linux Mint.
 - [Sentry](https://sentry.io/for/open-source/) - Sentry provides free error tracking and performance monitoring for open-source projects with generous usage limits and no term limit.
 - [Unstatus](https://unstatus.app/oss) - Unstatus Scale plan for qualifying open-source projects.
+- [UptimeRobot](https://uptimerobot.com/sponsorship/) - UptimeRobot sponsors a paid Solo or Team plan for non-profit organizations and the open source projects they run, covering uptime monitoring, status pages and alerting.
 
 ## Security
 
@@ -115,6 +119,7 @@ Free tools, services, and credits offered to open-source projects and their main
 - [Chromatic](https://chromatic.com/docs/open-source) - Free visual testing plan for qualifying open source projects, built by the Storybook team. Includes 35,000 Chrome snapshots per month with cross-browser testing across Chrome, Firefox, Safari, and Edge.
 - [Codecov](https://about.codecov.io/for/open-source/) - Free forever code coverage for open source projects with unlimited public repositories, PR comments, status checks, and API access. Trusted by over 60,000 OSS projects.
 - [Coveralls](https://coveralls.io/) - Free forever code coverage tracking for open source projects with support for C/C++, Go, Java, JavaScript, Python, Ruby, PHP, .NET, and more.
+- [UI Verify](https://uiverify.ai/docs/free-for-open-source) - Free visual regression testing for open source projects, built for coding agents. Includes 50,000 snapshots per month, self-serve at sign-up with no approval and no credit card.
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.

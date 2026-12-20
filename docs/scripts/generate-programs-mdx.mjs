@@ -79,12 +79,17 @@ const buildMarkdownBody = (p) => {
   return sections.join("\n\n");
 };
 
+const YAML_UNSAFE_RE = /:\s|:$|[\n\r]|^[#&*!|>'"%@`[\]{},?-]|^\s|\s$/;
+
+const formatYamlScalar = (value) =>
+  YAML_UNSAFE_RE.test(value) ? JSON.stringify(value) : value;
+
 let count = 0;
 for (const p of programs) {
   const frontmatter = [
     "---",
-    `title: ${p.name}`,
-    `description: ${p.description}`,
+    `title: ${formatYamlScalar(p.name)}`,
+    `description: ${formatYamlScalar(p.description)}`,
     "---",
   ].join("\n");
 

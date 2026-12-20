@@ -1,4 +1,5 @@
 import _1password from "./programs/1password.json" with { type: "json" };
+import _12happyOpenSource from "./programs/12happy-open-source.json" with { type: "json" };
 import algolia from "./programs/algolia.json" with { type: "json" };
 import anthropicClaude from "./programs/anthropic-claude.json" with { type: "json" };
 import argos from "./programs/argos.json" with { type: "json" };
@@ -22,6 +23,7 @@ import datadog from "./programs/datadog.json" with { type: "json" };
 import deepsource from "./programs/deepsource.json" with { type: "json" };
 import digitalocean from "./programs/digitalocean.json" with { type: "json" };
 import docker from "./programs/docker.json" with { type: "json" };
+import featureflipProForOpenSource from "./programs/featureflip-pro-for-open-source.json" with { type: "json" };
 import gitbook from "./programs/gitbook.json" with { type: "json" };
 import githubCopilot from "./programs/github-copilot.json" with { type: "json" };
 import gitlab from "./programs/gitlab.json" with { type: "json" };
@@ -39,6 +41,7 @@ import pullfrogForOss from "./programs/pullfrog-for-oss.json" with { type: "json
 import sanity from "./programs/sanity.json" with { type: "json" };
 import semaphore from "./programs/semaphore.json" with { type: "json" };
 import sentry from "./programs/sentry.json" with { type: "json" };
+import seqora from "./programs/seqora.json" with { type: "json" };
 import signpath from "./programs/signpath.json" with { type: "json" };
 import simafriVpsForOpenSource from "./programs/simafri-vps-for-open-source.json" with { type: "json" };
 import sleekAnalyticsOssProgram from "./programs/sleek-analytics-oss-program.json" with { type: "json" };
@@ -48,13 +51,16 @@ import sonarcloud from "./programs/sonarcloud.json" with { type: "json" };
 import sourcery from "./programs/sourcery.json" with { type: "json" };
 import stainlessOpenSourceProgram from "./programs/stainless-open-source-program.json" with { type: "json" };
 import temboOpenSourceProgram from "./programs/tembo-open-source-program.json" with { type: "json" };
+import uiverify from "./programs/uiverify.json" with { type: "json" };
 import unstatusOssProgram from "./programs/unstatus-oss-program.json" with { type: "json" };
 import upstash from "./programs/upstash.json" with { type: "json" };
+import uptimerobot from "./programs/uptimerobot.json" with { type: "json" };
 import vercel from "./programs/vercel.json" with { type: "json" };
 import webclawOssProgram from "./programs/webclaw-oss-program.json" with { type: "json" };
 import zulip from "./programs/zulip.json" with { type: "json" };
 
 export const rawPrograms = [
+  _12happyOpenSource,
   _1password,
   algolia,
   anthropicClaude,
@@ -79,6 +85,7 @@ export const rawPrograms = [
   deepsource,
   digitalocean,
   docker,
+  featureflipProForOpenSource,
   gitbook,
   githubCopilot,
   gitlab,
@@ -96,6 +103,7 @@ export const rawPrograms = [
   sanity,
   semaphore,
   sentry,
+  seqora,
   signpath,
   simafriVpsForOpenSource,
   sleekAnalyticsOssProgram,
@@ -105,8 +113,10 @@ export const rawPrograms = [
   sourcery,
   stainlessOpenSourceProgram,
   temboOpenSourceProgram,
+  uiverify,
   unstatusOssProgram,
   upstash,
+  uptimerobot,
   vercel,
   webclawOssProgram,
   zulip,
