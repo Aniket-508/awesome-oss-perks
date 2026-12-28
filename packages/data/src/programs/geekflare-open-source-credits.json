@@ -1,0 +1,24 @@
+{
+  "slug": "geekflare-open-source-credits",
+  "name": "Geekflare Open Source Credits",
+  "provider": "Geekflare",
+  "url": "https://geekflare.com/open-source-credits/",
+  "category": "devtools",
+  "description": "Maintainers of open source projects get 50,000 bonus API credits to use Geekflare's web scraping, crawling, search, screenshot and other APIs in their project, its tests or its documentation.",
+  "perks": [
+    {
+      "title": "50,000 API credits",
+      "description": "One-time grant of 50,000 credits, valid for one year, for web scraping, search, screenshot and other Geekflare APIs"
+    }
+  ],
+  "eligibility": [
+    "Public project under an open source license",
+    "At least 250 stars on GitHub or GitLab",
+    "Actively maintained, and the applicant is a maintainer or core contributor",
+    "A free Geekflare account"
+  ],
+  "applicationProcess": [
+    "Sign up free at geekflare.com, then apply at geekflare.com/open-source-credits with your repository URL. Applications are reviewed by hand and answered by email."
+  ],
+  "tags": ["api", "web-scraping"]
+}
