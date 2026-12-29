@@ -1,0 +1,21 @@
+{
+  "slug": "andromity",
+  "name": "Andromity",
+  "provider": "Andromity",
+  "url": "https://andromity.com",
+  "category": "devtools",
+  "description": "Code review help for small GitHub teams. Andromity is a hosted AI code reviewer that gives a pull request a fast first pass: a summary, severity-ranked findings on exact lines, and team rules taken from REVIEW.md/AGENTS.md. It never approves, pushes or merges, and no source code is stored on Andromity servers. Docs: https://docs.andromity.com GitHub App: https://github.com/apps/andromityai",
+  "perks": [
+    {
+      "title": "Free during open beta",
+      "description": "AI pull request reviews are free during the open beta; this is not an OSS-exclusive program."
+    }
+  ],
+  "eligibility": [
+    "GitHub pull request authors and maintainers during the open beta"
+  ],
+  "applicationProcess": [
+    "Install the Andromity GitHub App from https://github.com/apps/andromityai"
+  ],
+  "tags": ["open-source"]
+}
