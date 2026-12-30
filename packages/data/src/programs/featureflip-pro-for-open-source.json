@@ -4,25 +4,27 @@
   "provider": "Featureflip",
   "url": "https://featureflip.io/open-source/",
   "category": "devtools",
-  "description": "Featureflip gives open-source projects its Pro feature flag plan free, with no end date, for flags in the project itself.",
+  "description": "Featureflip gives open-source projects that outgrow its Free plan the Pro feature flag plan at no cost for 12 months, renewable, for flags in the project itself.",
   "perks": [
     {
       "title": "Pro plan at $0",
       "description": "The $99/month Pro plan, unchanged: unlimited flags, 10 projects, up to 10 team members, rollout ramps, flag triggers and flag owners."
     },
     {
-      "title": "No card, no renewal",
-      "description": "A single-use promotion code takes Pro to $0 at checkout and keeps it there for as long as the project qualifies."
+      "title": "No card needed",
+      "description": "A single-use promotion code takes Pro to $0 at checkout. Approval covers 12 months and is renewed while the project is active and using its flags."
     }
   ],
   "eligibility": [
     "Public code under an OSI-approved license. Source-available licenses don't count.",
     "The project is still maintained: recent commits, a release in the past year, or issues getting answers.",
-    "The Featureflip organization is for the project itself. A company's paid product built on the code needs a regular plan."
+    "People outside the team use it: outside contributors, downloads, dependent repositories or user issues.",
+    "The Featureflip organization is for the project itself. A company's paid product built on the code needs a regular plan.",
+    "The Free plan is too small for the project: it has hit a limit (10 flags, 2 environments, 3 team members) or needs a Pro feature."
   ],
   "applicationProcess": [
-    "Sign up for a free Featureflip account and create an organization for the project.",
-    "Email contact@featureflip.io with the subject \"Open source Pro\", the repository link and the organization name.",
+    "Sign up for a free Featureflip account and create an organization for the project. The Free plan runs in production and needs no approval, so most projects can start there.",
+    "When the project outgrows Free, email contact@featureflip.io with the subject \"Open source Pro\" and the project's name. Include the repository link, the organization name and what you need that Free doesn't have.",
     "A person reviews every application. Approved projects get a promotion code to enter under Billing."
   ],
   "tags": ["feature-flags", "devtools", "open-source"]
