@@ -4,7 +4,7 @@
   "provider": "Featureflip",
   "url": "https://featureflip.io/open-source/",
   "category": "devtools",
-  "description": "Featureflip gives open-source projects its Pro feature flag plan free for 12 months, renewable, for flags in the project itself.",
+  "description": "Featureflip gives open-source projects that outgrow its Free plan the Pro feature flag plan at no cost for 12 months, renewable, for flags in the project itself.",
   "perks": [
     {
       "title": "Pro plan at $0",
@@ -19,11 +19,12 @@
     "Public code under an OSI-approved license. Source-available licenses don't count.",
     "The project is still maintained: recent commits, a release in the past year, or issues getting answers.",
     "People outside the team use it: outside contributors, downloads, dependent repositories or user issues.",
-    "The Featureflip organization is for the project itself. A company's paid product built on the code needs a regular plan."
+    "The Featureflip organization is for the project itself. A company's paid product built on the code needs a regular plan.",
+    "The Free plan is too small for the project: it has hit a limit (10 flags, 2 environments, 3 team members) or needs a Pro feature."
   ],
   "applicationProcess": [
-    "Sign up for a free Featureflip account and create an organization for the project.",
-    "Email contact@featureflip.io with the subject \"Open source Pro\", the repository link, the organization name and one thing you plan to put behind a flag.",
+    "Sign up for a free Featureflip account and create an organization for the project. The Free plan runs in production and needs no approval, so most projects can start there.",
+    "When the project outgrows Free, email contact@featureflip.io with the subject \"Open source Pro\" and the project's name. Include the repository link, the organization name and what you need that Free doesn't have.",
     "A person reviews every application. Approved projects get a promotion code to enter under Billing."
   ],
   "tags": ["feature-flags", "devtools", "open-source"]
