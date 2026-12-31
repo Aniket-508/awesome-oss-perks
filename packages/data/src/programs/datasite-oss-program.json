@@ -1,0 +1,22 @@
+{
+  "slug": "datasite-oss-program",
+  "name": "Datasite OSS Program",
+  "provider": "Datasite",
+  "url": "https://datasite.sh/oss-program/",
+  "applicationUrl": "https://datasite.sh/",
+  "category": "analytics",
+  "description": "Eligible open-source projects can get the Starter plan with 500K monthly events free for one year. Keep traffic, events, funnels, and tracked revenue in one workspace while your project meets the program terms.",
+  "perks": [
+    {
+      "title": "Starter Paid Plan - 1 year",
+      "description": "500k events/m"
+    }
+  ],
+  "eligibility": [
+    "Your project should meet these requirements.\n\nPublicly hosted on a major forge\nProject must be on GitHub, GitLab, or Bitbucket with a valid open-source license (MIT, Apache-2.0, GPL, etc.).\n\nLive website or demo\nYou need a real, working site or demo you want to track - not just a repo on its own.\n\nActively maintained\nAt least one commit or release in the last 6 months shows the project is alive.\n\nOpen source\nNot a closed-source, commercial, or paid product. Free/open tiers of otherwise commercial products are reviewed case-by-case.\n\nNot in a competing sponsorship\nNot already receiving free analytics from a competing product's sponsorship program. Other unrelated sponsorships are fine."
+  ],
+  "applicationProcess": [
+    "Tell us about your project. The template includes everything we need to review your application.\n1. Add your project details to the email template.\n2. Send it to oss@datasite.sh.\n3. If approved, we’ll send setup and attribution instructions. Your sponsored plan starts once attribution is live."
+  ],
+  "tags": ["analytics"]
+}
